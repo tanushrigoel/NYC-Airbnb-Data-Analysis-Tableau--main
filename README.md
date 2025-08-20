@@ -20,5 +20,3 @@ This project explores Airbnb listings across New York City using **Tableau** for
 
 ## 📌 Learnings
 This project enhanced my skills in data visualization, dashboard storytelling, and deriving actionable insights from large datasets.
-
-## 📎 *https://www.linkedin.com/feed/update/urn:li:activity:7262685303797071873/ (Linkedin Post)*
